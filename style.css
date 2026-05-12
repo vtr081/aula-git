@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 *{
   margin: 0;
@@ -66,4 +67,56 @@
 .campo input::placeholder{
   color: #000;
   font-size: 14px;
+=======
+main{
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    padding: 10px;
+}
+
+
+h1{
+    text-align: center;
+}
+
+
+div{
+    border: 3px solid black;
+    padding: 10px;
+    background-color: black;
+    border-radius: 5px;
+    width: 600px;
+    height: 150px;
+    
+}
+
+.btn1{
+    height: 10px;
+    padding: 13px;
+    background-color: orange;
+    border-radius: 5px;
+    width: 150px;
+    height: 15px;
+    text-align: center;
+}
+.Botao1{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.btn2{
+    height: 10px;
+    padding: 13px;
+    background-color: orange;
+    border-radius: 5px;
+    width: 150px;
+    height: 15px;
+    text-align: center;
+}
+.Botao2{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    
+>>>>>>> 893cc04ad23e8f6da63c2a56e49f5d164c5d7352
 }
