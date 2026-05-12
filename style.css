@@ -1,0 +1,51 @@
+main{
+    flex-direction: column;
+    align-items: center;
+    display: flex;
+    padding: 10px;
+}
+
+
+h1{
+    text-align: center;
+}
+
+
+div{
+    border: 3px solid black;
+    padding: 10px;
+    background-color: black;
+    border-radius: 5px;
+    width: 600px;
+    height: 150px;
+    
+}
+
+.btn1{
+    height: 10px;
+    padding: 13px;
+    background-color: orange;
+    border-radius: 5px;
+    width: 150px;
+    height: 15px;
+    text-align: center;
+}
+.Botao1{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+.btn2{
+    height: 10px;
+    padding: 13px;
+    background-color: orange;
+    border-radius: 5px;
+    width: 150px;
+    height: 15px;
+    text-align: center;
+}
+.Botao2{
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    
+}
